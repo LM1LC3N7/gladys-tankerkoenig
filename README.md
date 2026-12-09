@@ -3,7 +3,7 @@
 [Gladys Assistant](https://gladysassistant.com) external integration for
 **Tankerkönig** (fuel prices in Germany): prices per station and fuel type,
 cheapest station nearby, price threshold scene triggers and a dashboard
-widget. **Unofficial, not affiliated with Tankerkönig.** Data: Tankerkönig /
+widget. **Unofficial, not affiliated with Tankerkönig.** Tankerkönig and its logo are trademarks of Tankerkönig UG (haftungsbeschränkt). This integration is unofficial, is not affiliated with Tankerkönig and is not endorsed or sponsored by Tankerkönig UG (haftungsbeschränkt). Data: Tankerkönig /
 MTS-K, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 User documentation: [docs/en.md](docs/en.md) · [docs/fr.md](docs/fr.md).

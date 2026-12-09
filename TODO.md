@@ -39,3 +39,7 @@
 - A `house` field (source `houses`, Gladys 5.2) on the scene action for the
   instances with several houses (today: the first located house).
 - A "price rose" trigger, and a daily min/max per station.
+
+## Decisions
+
+- Official logo (rule of Louis 2026-12-05): permitted. Logo = inline SVG symbol tk-logo of the header of https://www.tankerkoenig.de (default colors, unmodified); the imprint (/impressum) has no rule on its own logo. Owner read in the imprint: Tankerkönig UG (haftungsbeschränkt). No THIRD_PARTY_NOTICES.md in this repo (not created).

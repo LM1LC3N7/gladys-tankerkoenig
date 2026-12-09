@@ -1,6 +1,6 @@
 # Tankerkönig
 
-**Unofficial connector, not affiliated with Tankerkönig.** It brings the fuel
+**Unofficial connector, not affiliated with Tankerkönig.** Tankerkönig and its logo are trademarks of Tankerkönig UG (haftungsbeschränkt). This integration is unofficial, is not affiliated with Tankerkönig and is not endorsed or sponsored by Tankerkönig UG (haftungsbeschränkt). It brings the fuel
 prices of Germany into Gladys through the
 [Tankerkönig](https://creativecommons.tankerkoenig.de/) open data API: every
 German station must report its Super E5, Super E10 and Diesel prices to the

@@ -1,6 +1,6 @@
 # Tankerkönig
 
-**Connecteur non officiel, sans lien avec Tankerkönig.** Il amène les prix des
+**Connecteur non officiel, sans lien avec Tankerkönig.** Tankerkönig et son logo sont des marques de Tankerkönig UG (haftungsbeschränkt). Cette intégration est non officielle, sans lien avec Tankerkönig ni approuvée par Tankerkönig UG (haftungsbeschränkt). Il amène les prix des
 carburants en Allemagne dans Gladys via l'API ouverte de
 [Tankerkönig](https://creativecommons.tankerkoenig.de/) : chaque station
 allemande doit déclarer ses prix Super E5, Super E10 et Diesel à la
