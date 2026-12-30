@@ -10,6 +10,7 @@ import { WIDGET_COLORS } from '@gladysassistant/integration-sdk';
 import { FUEL_NAMES } from './constants.js';
 import { T } from './i18n.js';
 import { formatPrice, mills } from './model.js';
+import { dateFormatter } from './dateFormatter.js';
 
 const pick = (text, language) => (typeof text === 'string' ? text : (text[language] ?? text.en));
 const SHORT = { e5: 'E5', e10: 'E10', diesel: 'D' };
@@ -17,7 +18,7 @@ const ATTRIBUTION = 'Tankerkönig / MTS-K (CC BY 4.0)';
 
 function clock(iso, language) {
   try {
-    return new Intl.DateTimeFormat(language === 'fr' ? 'fr-FR' : 'en-GB', {
+    return dateFormatter(language === 'fr' ? 'fr-FR' : 'en-GB', {
       hour: '2-digit',
       minute: '2-digit',
       timeZone: 'Europe/Berlin',
